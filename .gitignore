@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+env/
+.env
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+data/
+outputs/
+*.joblib
+*.pt
+*.pth
+.DS_Store
